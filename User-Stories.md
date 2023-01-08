@@ -1,6 +1,6 @@
 This is to inform about the features that users expect from this API. 
 
-For the users, we have three key users: Staff, Students and Lecturers. 
+For the users, we have three key users: Admin, Lecturers and Students. 
 
 ### Student
 
